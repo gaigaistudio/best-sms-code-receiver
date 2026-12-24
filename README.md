@@ -117,3 +117,5 @@ A：DogeSMS 提供完整 API，可批量获取号码、查询状态、接收验�
 
 > 无需真实手机号，180+ 国家号码任你选，低至 **$0.05 起**。
 > 注册、验证、保护隐私，一步到位。
+
+ [[18+] Complete Guide to Uncensored AI Video Generation: Top NSFW Tools & Step-by-Step Tutorial](https://github.com/gaigaistudio/18video)
